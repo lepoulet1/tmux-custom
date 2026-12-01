@@ -25,7 +25,7 @@ etat.sh affiche l'état de ma machine
 
 harbor-launch.sh attend que vLLM réponde, puis propose de lancer un benchmark Harbor.
 
-
+j'ajoute une vidéo qui montre le fonctionnement réel.
 
 
 
