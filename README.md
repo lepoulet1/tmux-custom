@@ -12,4 +12,4 @@ J'ai aussi un preset de base actuellment sur lequel je peux expandre dans le fut
 
 <img width="1245" height="756" alt="tmux" src="https://github.com/user-attachments/assets/b78c5b92-6341-48c8-98ea-67b98053f767" />
 
-j'ai ajouter une vidéo de moi qui l'utilise
+
