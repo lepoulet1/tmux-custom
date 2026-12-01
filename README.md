@@ -9,3 +9,5 @@ je pense que les plus notables sont le menu pour gerer les workplaces avant entr
 j'aime bien utilisé la souris, même dans les invites de commandes, et ce tmux custom me permet de faire ça, changer de fenetres les agrandir ou réduire avec la souris, tout en pouvant etre désactivé facilement avec f2 pour permettre de copier coller dans l'interface de commande.
 
 J'ai aussi un preset de base actuellment sur lequel je peux expandre dans le futur, pour l'instant il ouvre vllm, nvtop et la mise en place du unicorn de harbor (plateforme des benchmark terminal bench) pour avoir le webui sur mon lan. 
+
+<img width="1245" height="756" alt="tmux" src="https://github.com/user-attachments/assets/b78c5b92-6341-48c8-98ea-67b98053f767" />
