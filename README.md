@@ -15,7 +15,7 @@ Les workspaces passent par trois scripts.
 tmux-workspaces.sh est l'écran où on choisit, crée ou supprime un workspace. 
 <img width="979" height="512" alt="tmux menu" src="https://github.com/user-attachments/assets/49e44252-8915-479b-b43e-f5887ba679ce" />
 
-tmux-switch.sh fait la bascule : il sauvegarde le workspace en cours, recrée l'autre avec tmux-resurrect et relance. 
+tmux-switch.sh permet de passer entre workplaces rapidement : il sauvegarde le workspace en cours, recrée l'autre avec tmux-resurrect et relance. 
 
 tmux-save-current.sh est la sauvegarde manuelle du menu, sans changer de workspace.
 
