@@ -11,3 +11,5 @@ j'aime bien utilisé la souris, même dans les invites de commandes, et ce tmux 
 J'ai aussi un preset de base actuellment sur lequel je peux expandre dans le futur, pour l'instant il ouvre vllm, nvtop et la mise en place du unicorn de harbor (plateforme des benchmark terminal bench) pour avoir le webui sur mon lan. 
 
 <img width="1245" height="756" alt="tmux" src="https://github.com/user-attachments/assets/b78c5b92-6341-48c8-98ea-67b98053f767" />
+
+j'ai ajouter une vidéo de moi qui l'utilise
