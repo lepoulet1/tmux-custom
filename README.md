@@ -1,8 +1,6 @@
 # tmux-custom
 
-
-
-
+<img width="979" height="512" alt="tmux menu" src="https://github.com/user-attachments/assets/49e44252-8915-479b-b43e-f5887ba679ce" />
 
 Petit project, c'est un tmux custom.
 Je pourrais pas trop faire une liste des changements exactes, 
